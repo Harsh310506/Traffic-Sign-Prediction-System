@@ -1,0 +1,21 @@
+# Local Python environments and caches
+.venv/
+venv/
+env/
+myenv/
+__pycache__/
+*.py[cod]
+
+# Notebook and tool-generated files
+.ipynb_checkpoints/
+
+# Local datasets and generated training loaders
+data/
+serialized_data/train_data_loader*
+serialized_data/test_data_loader*
+
+# Local logs and editor files
+*.log
+.env
+.vscode/
+serialized_data/transformer.pt
